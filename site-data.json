@@ -1,0 +1,1196 @@
+{
+  "locale": "zh",
+  "themeId": "dark-acid",
+  "publishThemeIds": [
+    "dark-acid",
+    "gallery-light"
+  ],
+  "translations": {
+    "zh": {
+      "profile": {
+        "name": "KK",
+        "role": "建筑 / 空间 / Vibe Coding",
+        "city": "Berlin / Remote",
+        "intro": "我把建筑设计、空间叙事、影像表达和快速原型放在同一个作品集中，用更直接的视觉体验展示不同阶段的思考。",
+        "socials": [
+          {
+            "label": "Instagram"
+          },
+          {
+            "label": "GitHub"
+          },
+          {
+            "label": "Behance"
+          }
+        ]
+      },
+      "hero": {
+        "tag": "Available for projects",
+        "words": [
+          {
+            "text": "DESIGN",
+            "variant": "solid"
+          },
+          {
+            "text": "BUILDS",
+            "variant": "outline"
+          },
+          {
+            "text": "CODE",
+            "variant": "accent"
+          }
+        ],
+        "description": "Bridging architectural thinking and creative technology — from spatial concepts to interactive digital experiences.",
+        "primaryLabel": "View Work",
+        "secondaryLabel": "Get in Touch"
+      },
+      "stats": [
+        {
+          "value": 12,
+          "label": "Projects Built"
+        },
+        {
+          "value": 3,
+          "label": "Languages"
+        },
+        {
+          "value": 5,
+          "label": "Years Experience"
+        },
+        {
+          "value": 4,
+          "label": "Tools Mastered"
+        }
+      ],
+      "marquees": [
+        [
+          "ArchiCAD",
+          "GDL Scripting",
+          "Parametric Design",
+          "React",
+          "Three.js",
+          "ComfyUI",
+          "Spatial Thinking"
+        ],
+        [
+          "Architecture",
+          "Vibe Coding",
+          "Spring Animation",
+          "Spatial Design",
+          "Open Source",
+          "德语 · 中文 · English"
+        ]
+      ],
+      "about": {
+        "eyebrow": "About",
+        "title": "Projects",
+        "dimTitle": "that matter",
+        "quote": "\"Space should be as carefully coded as it is carefully drawn.\"",
+        "paragraphs": [
+          "Working at the intersection of architectural space and digital interaction — where parametric thinking meets creative technology.",
+          "Based between studio work and browser experiments, building things that bridge the physical and the digital.",
+          "My tools span from architecture software and rendering workflows to React, maps, AI image systems, and fast product prototypes."
+        ]
+      },
+      "skills": [
+        {
+          "name": "Architecture / Spatial Design",
+          "level": 92
+        },
+        {
+          "name": "UI / Product Design",
+          "level": 88
+        },
+        {
+          "name": "JavaScript / React",
+          "level": 80
+        },
+        {
+          "name": "Generative AI / ComfyUI",
+          "level": 76
+        },
+        {
+          "name": "Visualization / Rendering",
+          "level": 84
+        },
+        {
+          "name": "Vibe Coding",
+          "level": 86
+        }
+      ],
+      "footer": {
+        "left": "© 2026 KK — Architecture & Code",
+        "right": "Designed & built with precision"
+      },
+      "projects": {
+        "monolith-archive": {
+          "title": "Monolith Archive",
+          "subtitle": "高密度城市中的垂直公共剖面",
+          "summary": "以巨构网格和公共平台组织垂直城市生活，强调剖面、阴影和立面秩序。",
+          "description": "这个模板适合建筑项目、竞赛方案和完整设计课题。页面以大图网格建立第一印象，再用指标、图集和叙事段落把总平面、剖面、材料、场地关系串起来。",
+          "tags": [
+            "高层综合体",
+            "剖面",
+            "公共空间",
+            "竞赛"
+          ],
+          "metrics": [
+            {
+              "label": "类型",
+              "value": "建筑设计"
+            },
+            {
+              "label": "尺度",
+              "value": "城市综合体"
+            },
+            {
+              "label": "阶段",
+              "value": "Concept"
+            }
+          ]
+        },
+        "terrain-house": {
+          "title": "Terrain House",
+          "subtitle": "嵌入地形的住宅与光井系统",
+          "summary": "面向坡地住宅的慢速空间叙事，强调自然光、屋顶地景和动线层次。",
+          "description": "Editorial Case Study 更像一本建筑杂志的长文页面，适合展示设计逻辑、概念演化、场地回应和过程图。替换图片后可以直接作为完整项目页。",
+          "tags": [
+            "住宅",
+            "地形",
+            "自然光",
+            "材料"
+          ],
+          "metrics": [
+            {
+              "label": "面积",
+              "value": "820 m2"
+            },
+            {
+              "label": "工具",
+              "value": "Rhino / V-Ray"
+            },
+            {
+              "label": "年份",
+              "value": "2025"
+            }
+          ]
+        },
+        "cinematic-courtyard": {
+          "title": "Cinematic Courtyard",
+          "subtitle": "庭院、影像和连续视差滚动",
+          "summary": "把空间体验拆成镜头，适合用全屏图像、错位文字和滚动节奏展示。",
+          "description": "Cinematic Scroll 用更强的屏幕占比和滚动节奏展示项目，适合渲染图、动画分镜、沉浸式叙事和带有情绪的空间实验。",
+          "tags": [
+            "庭院",
+            "动线",
+            "影像化",
+            "滚动叙事"
+          ],
+          "metrics": [
+            {
+              "label": "媒介",
+              "value": "Image / Motion"
+            },
+            {
+              "label": "模板",
+              "value": "Cinematic"
+            },
+            {
+              "label": "重点",
+              "value": "Atmosphere"
+            }
+          ]
+        },
+        "urban-index": {
+          "title": "Urban Index",
+          "subtitle": "城市微空间观察与类型学索引",
+          "summary": "把街角、入口、界面、临时构筑物变成可筛选的研究索引。",
+          "description": "Archive Index 适合大量小项目、调研样本、摄影记录和过程档案。它保持信息密度，让项目像一张可展开的目录表。",
+          "tags": [
+            "城市观察",
+            "类型学",
+            "摄影",
+            "研究"
+          ],
+          "metrics": [
+            {
+              "label": "样本",
+              "value": "48"
+            },
+            {
+              "label": "格式",
+              "value": "Archive"
+            },
+            {
+              "label": "城市",
+              "value": "Berlin"
+            }
+          ]
+        },
+        "prompt-machines": {
+          "title": "Prompt Machines",
+          "subtitle": "AI 小工具、交互原型和 vibe coding 实验",
+          "summary": "一组快速生成、快速测试的界面实验，关注即时反馈和可玩的交互。",
+          "description": "Vibe Lab 专门给创意代码、AI 工具、网页小实验和快速原型使用。页面视觉更跳，卡片更轻，适合把不同方向的成果放在同一组里。",
+          "tags": [
+            "AI",
+            "Prototype",
+            "React",
+            "Creative Coding"
+          ],
+          "metrics": [
+            {
+              "label": "周期",
+              "value": "1-3 days"
+            },
+            {
+              "label": "输出",
+              "value": "Web Apps"
+            },
+            {
+              "label": "状态",
+              "value": "Playable"
+            }
+          ]
+        },
+        "material-gallery": {
+          "title": "Material Gallery",
+          "subtitle": "材质、渲染、构造节点和视觉碎片墙",
+          "summary": "用墙面式图库保存材质测试、渲染局部、构造节点和视觉片段。",
+          "description": "Gallery Wall 适合图片驱动的项目，可以展示大量渲染、草图、AI 图像、材质研究和过程切片，文字保持轻量。",
+          "tags": [
+            "材质",
+            "渲染",
+            "图像墙",
+            "视觉研究"
+          ],
+          "metrics": [
+            {
+              "label": "图像",
+              "value": "Gallery"
+            },
+            {
+              "label": "用途",
+              "value": "Mood / Detail"
+            },
+            {
+              "label": "工具",
+              "value": "Blender / AI"
+            }
+          ]
+        }
+      }
+    },
+    "en": {
+      "profile": {
+        "name": "KK",
+        "role": "Architecture / Space / Vibe Coding",
+        "city": "Berlin / Remote",
+        "intro": "I bring architectural design, spatial storytelling, visual systems, and fast prototypes into one portfolio, using direct visual experiences to show work across different stages.",
+        "socials": [
+          {
+            "label": "Instagram"
+          },
+          {
+            "label": "GitHub"
+          },
+          {
+            "label": "Behance"
+          }
+        ]
+      },
+      "hero": {
+        "tag": "Available for projects",
+        "words": [
+          {
+            "text": "DESIGN",
+            "variant": "solid"
+          },
+          {
+            "text": "BUILDS",
+            "variant": "outline"
+          },
+          {
+            "text": "CODE",
+            "variant": "accent"
+          }
+        ],
+        "description": "Bridging architectural thinking and creative technology — from spatial concepts to interactive digital experiences.",
+        "primaryLabel": "View Work",
+        "secondaryLabel": "Get in Touch"
+      },
+      "stats": [
+        {
+          "value": 12,
+          "label": "Projects Built"
+        },
+        {
+          "value": 3,
+          "label": "Languages"
+        },
+        {
+          "value": 5,
+          "label": "Years Experience"
+        },
+        {
+          "value": 4,
+          "label": "Tools Mastered"
+        }
+      ],
+      "marquees": [
+        [
+          "ArchiCAD",
+          "GDL Scripting",
+          "Parametric Design",
+          "React",
+          "Three.js",
+          "ComfyUI",
+          "Spatial Thinking"
+        ],
+        [
+          "Architecture",
+          "Vibe Coding",
+          "Spring Animation",
+          "Spatial Design",
+          "Open Source",
+          "德语 · 中文 · English"
+        ]
+      ],
+      "about": {
+        "eyebrow": "About",
+        "title": "Projects",
+        "dimTitle": "that matter",
+        "quote": "\"Space should be as carefully coded as it is carefully drawn.\"",
+        "paragraphs": [
+          "Working at the intersection of architectural space and digital interaction — where parametric thinking meets creative technology.",
+          "Based between studio work and browser experiments, building things that bridge the physical and the digital.",
+          "My tools span from architecture software and rendering workflows to React, maps, AI image systems, and fast product prototypes."
+        ]
+      },
+      "skills": [
+        {
+          "name": "Architecture / Spatial Design",
+          "level": 92
+        },
+        {
+          "name": "UI / Product Design",
+          "level": 88
+        },
+        {
+          "name": "JavaScript / React",
+          "level": 80
+        },
+        {
+          "name": "Generative AI / ComfyUI",
+          "level": 76
+        },
+        {
+          "name": "Visualization / Rendering",
+          "level": 84
+        },
+        {
+          "name": "Vibe Coding",
+          "level": 86
+        }
+      ],
+      "footer": {
+        "left": "© 2026 KK — Architecture & Code",
+        "right": "Designed & built with precision"
+      },
+      "projects": {
+        "monolith-archive": {
+          "title": "Monolith Archive",
+          "subtitle": "A vertical public section for dense urban life",
+          "summary": "A megastructure grid organizes vertical city life through platforms, shadows, and facade order.",
+          "description": "This project format suits architecture projects, competitions, and complete studio topics. A large image grid establishes the first impression, then metrics, galleries, and narrative blocks connect site, section, material, and public life.",
+          "tags": [
+            "High-rise",
+            "Section",
+            "Public Space",
+            "Competition"
+          ],
+          "metrics": [
+            {
+              "label": "Type",
+              "value": "Architecture"
+            },
+            {
+              "label": "Scale",
+              "value": "Urban Complex"
+            },
+            {
+              "label": "Stage",
+              "value": "Concept"
+            }
+          ]
+        },
+        "terrain-house": {
+          "title": "Terrain House",
+          "subtitle": "A hillside home shaped by courtyards and light wells",
+          "summary": "A slow spatial narrative for a sloped residence, focused on daylight, roof terrain, and layered movement.",
+          "description": "Editorial Case Study reads like a long-form architecture magazine page, suited for design logic, concept development, site response, and process drawings.",
+          "tags": [
+            "Housing",
+            "Terrain",
+            "Daylight",
+            "Material"
+          ],
+          "metrics": [
+            {
+              "label": "Area",
+              "value": "820 m2"
+            },
+            {
+              "label": "Tools",
+              "value": "Rhino / V-Ray"
+            },
+            {
+              "label": "Year",
+              "value": "2025"
+            }
+          ]
+        },
+        "cinematic-courtyard": {
+          "title": "Cinematic Courtyard",
+          "subtitle": "Courtyard space, image sequences, and parallax scrolling",
+          "summary": "A spatial experience broken into frames, ideal for full-screen imagery, offset text, and scroll rhythm.",
+          "description": "Cinematic Scroll gives visual projects a stronger screen presence and pace. It is built for renderings, storyboards, immersive narratives, and atmospheric spatial studies.",
+          "tags": [
+            "Courtyard",
+            "Circulation",
+            "Cinematic",
+            "Scroll"
+          ],
+          "metrics": [
+            {
+              "label": "Media",
+              "value": "Image / Motion"
+            },
+            {
+              "label": "Template",
+              "value": "Cinematic"
+            },
+            {
+              "label": "Focus",
+              "value": "Atmosphere"
+            }
+          ]
+        },
+        "urban-index": {
+          "title": "Urban Index",
+          "subtitle": "A typological archive of urban micro-spaces",
+          "summary": "Street corners, entrances, interfaces, and temporary structures become a searchable research index.",
+          "description": "Archive Index suits many small works, survey samples, photographic records, and process archives. It keeps information dense and lets the portfolio behave like an expandable catalogue.",
+          "tags": [
+            "Urban Study",
+            "Typology",
+            "Photography",
+            "Research"
+          ],
+          "metrics": [
+            {
+              "label": "Samples",
+              "value": "48"
+            },
+            {
+              "label": "Format",
+              "value": "Archive"
+            },
+            {
+              "label": "City",
+              "value": "Berlin"
+            }
+          ]
+        },
+        "prompt-machines": {
+          "title": "Prompt Machines",
+          "subtitle": "AI tools, interactive prototypes, and vibe coding experiments",
+          "summary": "A set of fast-built, fast-tested interface experiments focused on instant feedback and playful interaction.",
+          "description": "Vibe Lab is made for creative coding, AI tools, small web experiments, and quick prototypes. The page feels lighter and more experimental, so different outputs can live in one group.",
+          "tags": [
+            "AI",
+            "Prototype",
+            "React",
+            "Creative Coding"
+          ],
+          "metrics": [
+            {
+              "label": "Cycle",
+              "value": "1-3 days"
+            },
+            {
+              "label": "Output",
+              "value": "Web Apps"
+            },
+            {
+              "label": "Status",
+              "value": "Playable"
+            }
+          ]
+        },
+        "material-gallery": {
+          "title": "Material Gallery",
+          "subtitle": "Materials, renderings, details, and visual fragments",
+          "summary": "A wall-like gallery for material tests, rendering crops, construction details, and visual studies.",
+          "description": "Gallery Wall is image-led and works well for renderings, sketches, AI images, material research, and process slices while keeping text light.",
+          "tags": [
+            "Material",
+            "Rendering",
+            "Detail",
+            "Gallery"
+          ],
+          "metrics": [
+            {
+              "label": "Mode",
+              "value": "Gallery"
+            },
+            {
+              "label": "Content",
+              "value": "Visual Tests"
+            },
+            {
+              "label": "Use",
+              "value": "Archive"
+            }
+          ]
+        }
+      }
+    },
+    "de": {
+      "profile": {
+        "name": "KK",
+        "role": "Architektur / Raum / Vibe Coding",
+        "city": "Berlin / Remote",
+        "intro": "Ich verbinde Architekturentwurf, räumliches Erzählen, visuelle Systeme und schnelle Prototypen in einem Portfolio, das Arbeiten über unterschiedliche Phasen direkt erfahrbar macht.",
+        "socials": [
+          {
+            "label": "Instagram"
+          },
+          {
+            "label": "GitHub"
+          },
+          {
+            "label": "Behance"
+          }
+        ]
+      },
+      "hero": {
+        "tag": "Verfügbar für Projekte",
+        "words": [
+          {
+            "text": "DESIGN",
+            "variant": "solid"
+          },
+          {
+            "text": "BAUT",
+            "variant": "outline"
+          },
+          {
+            "text": "CODE",
+            "variant": "accent"
+          }
+        ],
+        "description": "Eine Verbindung aus architektonischem Denken und kreativer Technologie — von Raumkonzepten bis zu interaktiven digitalen Erfahrungen.",
+        "primaryLabel": "Arbeiten ansehen",
+        "secondaryLabel": "Kontakt aufnehmen"
+      },
+      "stats": [
+        {
+          "value": 12,
+          "label": "Projekte gebaut"
+        },
+        {
+          "value": 3,
+          "label": "Sprachen"
+        },
+        {
+          "value": 5,
+          "label": "Jahre Erfahrung"
+        },
+        {
+          "value": 4,
+          "label": "Werkzeuge"
+        }
+      ],
+      "marquees": [
+        [
+          "ArchiCAD",
+          "GDL Scripting",
+          "Parametric Design",
+          "React",
+          "Three.js",
+          "ComfyUI",
+          "Spatial Thinking"
+        ],
+        [
+          "Architecture",
+          "Vibe Coding",
+          "Spring Animation",
+          "Spatial Design",
+          "Open Source",
+          "德语 · 中文 · English"
+        ]
+      ],
+      "about": {
+        "eyebrow": "Profil",
+        "title": "Projekte",
+        "dimTitle": "die zählen",
+        "quote": "\"Raum sollte so sorgfältig codiert werden, wie er gezeichnet wird.\"",
+        "paragraphs": [
+          "Ich arbeite an der Schnittstelle von architektonischem Raum und digitaler Interaktion, wo parametrisches Denken auf kreative Technologie trifft.",
+          "Zwischen Studioarbeit und Browserexperimenten entstehen Projekte, die physische und digitale Räume verbinden.",
+          "Meine Werkzeuge reichen von Architektursoftware und Rendering-Workflows bis zu React, Karten, KI-Bildsystemen und schnellen Produktprototypen."
+        ]
+      },
+      "skills": [
+        {
+          "name": "Architektur / Raumgestaltung",
+          "level": 92
+        },
+        {
+          "name": "UI / Produktdesign",
+          "level": 88
+        },
+        {
+          "name": "JavaScript / React",
+          "level": 80
+        },
+        {
+          "name": "Generative KI / ComfyUI",
+          "level": 76
+        },
+        {
+          "name": "Visualisierung / Rendering",
+          "level": 84
+        },
+        {
+          "name": "Vibe Coding",
+          "level": 86
+        }
+      ],
+      "footer": {
+        "left": "© 2026 KK — Architektur & Code",
+        "right": "Entworfen und gebaut mit Präzision"
+      },
+      "projects": {
+        "monolith-archive": {
+          "title": "Monolith Archive",
+          "subtitle": "Ein vertikaler öffentlicher Schnitt für dichte Stadt",
+          "summary": "Ein Megastruktur-Raster organisiert vertikales Stadtleben über Plattformen, Schatten und Fassadenordnung.",
+          "description": "Dieses Projektformat eignet sich für Architekturprojekte, Wettbewerbe und vollständige Studiothemen. Ein großes Bildraster setzt den ersten Eindruck, danach verbinden Kennzahlen, Galerien und Textblöcke Ort, Schnitt, Material und öffentliches Leben.",
+          "tags": [
+            "Hochhaus",
+            "Schnitt",
+            "Öffentlicher Raum",
+            "Wettbewerb"
+          ],
+          "metrics": [
+            {
+              "label": "Typ",
+              "value": "Architektur"
+            },
+            {
+              "label": "Maßstab",
+              "value": "Urbaner Komplex"
+            },
+            {
+              "label": "Phase",
+              "value": "Konzept"
+            }
+          ]
+        },
+        "terrain-house": {
+          "title": "Terrain House",
+          "subtitle": "Ein Hanghaus mit Höfen und Lichtschächten",
+          "summary": "Eine langsame räumliche Erzählung für ein Haus am Hang, fokussiert auf Tageslicht, Dachlandschaft und gestaffelte Bewegung.",
+          "description": "Editorial Case Study liest sich wie eine lange Architekturseite und eignet sich für Entwurfslogik, Konzeptentwicklung, Ortsbezug und Prozesszeichnungen.",
+          "tags": [
+            "Wohnen",
+            "Topografie",
+            "Tageslicht",
+            "Material"
+          ],
+          "metrics": [
+            {
+              "label": "Fläche",
+              "value": "820 m2"
+            },
+            {
+              "label": "Tools",
+              "value": "Rhino / V-Ray"
+            },
+            {
+              "label": "Jahr",
+              "value": "2025"
+            }
+          ]
+        },
+        "cinematic-courtyard": {
+          "title": "Cinematic Courtyard",
+          "subtitle": "Hofraum, Bildsequenzen und Parallax-Scroll",
+          "summary": "Eine Raumerfahrung in Einzelbildern, ideal für Vollbildmedien, versetzte Texte und Scrollrhythmus.",
+          "description": "Cinematic Scroll gibt visuellen Projekten mehr Präsenz und Tempo. Es ist für Renderings, Storyboards, immersive Erzählungen und atmosphärische Raumstudien gebaut.",
+          "tags": [
+            "Hof",
+            "Bewegung",
+            "Filmisch",
+            "Scroll"
+          ],
+          "metrics": [
+            {
+              "label": "Medium",
+              "value": "Bild / Motion"
+            },
+            {
+              "label": "Vorlage",
+              "value": "Cinematic"
+            },
+            {
+              "label": "Fokus",
+              "value": "Atmosphäre"
+            }
+          ]
+        },
+        "urban-index": {
+          "title": "Urban Index",
+          "subtitle": "Ein typologisches Archiv urbaner Mikroräume",
+          "summary": "Straßenecken, Eingänge, Schnittstellen und temporäre Strukturen werden zu einem durchsuchbaren Forschungsindex.",
+          "description": "Archive Index eignet sich für viele kleine Arbeiten, Untersuchungssamples, fotografische Aufzeichnungen und Prozessarchive. Die Ansicht bleibt informationsdicht und funktioniert wie ein erweiterbarer Katalog.",
+          "tags": [
+            "Stadtstudie",
+            "Typologie",
+            "Fotografie",
+            "Forschung"
+          ],
+          "metrics": [
+            {
+              "label": "Samples",
+              "value": "48"
+            },
+            {
+              "label": "Format",
+              "value": "Archiv"
+            },
+            {
+              "label": "Stadt",
+              "value": "Berlin"
+            }
+          ]
+        },
+        "prompt-machines": {
+          "title": "Prompt Machines",
+          "subtitle": "KI-Tools, interaktive Prototypen und Vibe-Coding-Experimente",
+          "summary": "Eine Serie schnell gebauter und getesteter Interface-Experimente mit Fokus auf Feedback und spielerische Interaktion.",
+          "description": "Vibe Lab ist für Creative Coding, KI-Tools, kleine Webexperimente und schnelle Prototypen gedacht. Die Seite wirkt leichter und experimenteller, damit unterschiedliche Ergebnisse zusammenpassen.",
+          "tags": [
+            "KI",
+            "Prototyp",
+            "React",
+            "Creative Coding"
+          ],
+          "metrics": [
+            {
+              "label": "Zyklus",
+              "value": "1-3 Tage"
+            },
+            {
+              "label": "Output",
+              "value": "Web Apps"
+            },
+            {
+              "label": "Status",
+              "value": "Spielbar"
+            }
+          ]
+        },
+        "material-gallery": {
+          "title": "Material Gallery",
+          "subtitle": "Materialien, Renderings, Details und visuelle Fragmente",
+          "summary": "Eine wandartige Galerie für Materialtests, Rendering-Ausschnitte, Konstruktionsdetails und visuelle Studien.",
+          "description": "Gallery Wall ist bildgeführt und eignet sich für Renderings, Skizzen, KI-Bilder, Materialstudien und Prozessfragmente mit wenig Text.",
+          "tags": [
+            "Material",
+            "Rendering",
+            "Detail",
+            "Galerie"
+          ],
+          "metrics": [
+            {
+              "label": "Modus",
+              "value": "Galerie"
+            },
+            {
+              "label": "Inhalt",
+              "value": "Visuelle Tests"
+            },
+            {
+              "label": "Nutzung",
+              "value": "Archiv"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "profile": {
+    "name": "KK",
+    "role": "建筑 / 空间 / Vibe Coding",
+    "city": "Berlin / Remote",
+    "intro": "我把建筑设计、空间叙事、影像表达和快速原型放在同一个作品集中，用更直接的视觉体验展示不同阶段的思考。",
+    "email": "hello@example.com",
+    "socials": [
+      {
+        "label": "Instagram",
+        "href": "https://instagram.com"
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com"
+      },
+      {
+        "label": "Behance",
+        "href": "https://behance.net"
+      }
+    ]
+  },
+  "hero": {
+    "tag": "Available for projects",
+    "words": [
+      {
+        "text": "DESIGN",
+        "variant": "solid"
+      },
+      {
+        "text": "BUILDS",
+        "variant": "outline"
+      },
+      {
+        "text": "CODE",
+        "variant": "accent"
+      }
+    ],
+    "description": "Bridging architectural thinking and creative technology — from spatial concepts to interactive digital experiences.",
+    "primaryLabel": "View Work",
+    "secondaryLabel": "Get in Touch"
+  },
+  "stats": [
+    {
+      "value": 12,
+      "label": "Projects Built"
+    },
+    {
+      "value": 3,
+      "label": "Languages"
+    },
+    {
+      "value": 5,
+      "label": "Years Experience"
+    },
+    {
+      "value": 4,
+      "label": "Tools Mastered"
+    }
+  ],
+  "marquees": [
+    [
+      "ArchiCAD",
+      "GDL Scripting",
+      "Parametric Design",
+      "React",
+      "Three.js",
+      "ComfyUI",
+      "Spatial Thinking"
+    ],
+    [
+      "Architecture",
+      "Vibe Coding",
+      "Spring Animation",
+      "Spatial Design",
+      "Open Source",
+      "德语 · 中文 · English"
+    ]
+  ],
+  "about": {
+    "eyebrow": "About",
+    "title": "Projects",
+    "dimTitle": "that matter",
+    "quote": "\"Space should be as carefully coded as it is carefully drawn.\"",
+    "paragraphs": [
+      "Working at the intersection of architectural space and digital interaction — where parametric thinking meets creative technology.",
+      "Based between studio work and browser experiments, building things that bridge the physical and the digital.",
+      "My tools span from architecture software and rendering workflows to React, maps, AI image systems, and fast product prototypes."
+    ]
+  },
+  "skills": [
+    {
+      "name": "Architecture / Spatial Design",
+      "level": 92
+    },
+    {
+      "name": "UI / Product Design",
+      "level": 88
+    },
+    {
+      "name": "JavaScript / React",
+      "level": 80
+    },
+    {
+      "name": "Generative AI / ComfyUI",
+      "level": 76
+    },
+    {
+      "name": "Visualization / Rendering",
+      "level": 84
+    },
+    {
+      "name": "Vibe Coding",
+      "level": 86
+    }
+  ],
+  "footer": {
+    "left": "© 2026 KK — Architecture & Code",
+    "right": "Designed & built with precision"
+  },
+  "projects": [
+    {
+      "id": "monolith-archive",
+      "title": "Monolith Archive",
+      "subtitle": "高密度城市中的垂直公共剖面",
+      "year": "2026",
+      "location": "Shanghai",
+      "category": "建筑",
+      "template": "monolith-grid",
+      "featured": true,
+      "cover": "media/monolith-archive-cover.png",
+      "images": [
+        "media/monolith-archive-cover.png",
+        "media/monolith-archive-detail-01.png",
+        "media/monolith-archive-detail-02.png"
+      ],
+      "summary": "以巨构网格和公共平台组织垂直城市生活，强调剖面、阴影和立面秩序。",
+      "description": "这个模板适合建筑项目、竞赛方案和完整设计课题。页面以大图网格建立第一印象，再用指标、图集和叙事段落把总平面、剖面、材料、场地关系串起来。",
+      "tags": [
+        "高层综合体",
+        "剖面",
+        "公共空间",
+        "竞赛"
+      ],
+      "metrics": [
+        {
+          "label": "类型",
+          "value": "建筑设计"
+        },
+        {
+          "label": "尺度",
+          "value": "城市综合体"
+        },
+        {
+          "label": "阶段",
+          "value": "Concept"
+        }
+      ],
+      "publish": true
+    },
+    {
+      "id": "terrain-house",
+      "title": "Terrain House",
+      "subtitle": "嵌入地形的住宅与光井系统",
+      "year": "2025",
+      "location": "Hangzhou",
+      "category": "建筑",
+      "template": "editorial-case-study",
+      "featured": true,
+      "cover": "media/terrain-house-cover.png",
+      "images": [
+        "media/terrain-house-cover.png",
+        "media/terrain-house-detail-01.png",
+        "media/terrain-house-detail-02.png"
+      ],
+      "summary": "面向坡地住宅的慢速空间叙事，强调自然光、屋顶地景和动线层次。",
+      "description": "Editorial Case Study 更像一本建筑杂志的长文页面，适合展示设计逻辑、概念演化、场地回应和过程图。替换图片后可以直接作为完整项目页。",
+      "tags": [
+        "住宅",
+        "地形",
+        "自然光",
+        "材料"
+      ],
+      "metrics": [
+        {
+          "label": "面积",
+          "value": "820 m2"
+        },
+        {
+          "label": "工具",
+          "value": "Rhino / V-Ray"
+        },
+        {
+          "label": "年份",
+          "value": "2025"
+        }
+      ],
+      "publish": true
+    },
+    {
+      "id": "cinematic-courtyard",
+      "title": "Cinematic Courtyard",
+      "subtitle": "庭院、影像和连续视差滚动",
+      "year": "2025",
+      "location": "Suzhou",
+      "category": "空间研究",
+      "template": "cinematic-scroll",
+      "featured": true,
+      "cover": "media/cinematic-courtyard-cover.png",
+      "images": [
+        "media/cinematic-courtyard-cover.png",
+        "media/cinematic-courtyard-detail-01.png",
+        "media/cinematic-courtyard-detail-02.png"
+      ],
+      "summary": "把空间体验拆成镜头，适合用全屏图像、错位文字和滚动节奏展示。",
+      "description": "Cinematic Scroll 用更强的屏幕占比和滚动节奏展示项目，适合渲染图、动画分镜、沉浸式叙事和带有情绪的空间实验。",
+      "tags": [
+        "庭院",
+        "动线",
+        "影像化",
+        "滚动叙事"
+      ],
+      "metrics": [
+        {
+          "label": "媒介",
+          "value": "Image / Motion"
+        },
+        {
+          "label": "模板",
+          "value": "Cinematic"
+        },
+        {
+          "label": "重点",
+          "value": "Atmosphere"
+        }
+      ],
+      "publish": true
+    },
+    {
+      "id": "urban-index",
+      "title": "Urban Index",
+      "subtitle": "城市微空间观察与类型学索引",
+      "year": "2024",
+      "location": "Berlin",
+      "category": "空间研究",
+      "template": "archive-index",
+      "featured": false,
+      "cover": "media/urban-index-cover.png",
+      "images": [
+        "media/urban-index-cover.png",
+        "media/urban-index-detail-01.png",
+        "media/urban-index-detail-02.png"
+      ],
+      "summary": "把街角、入口、界面、临时构筑物变成可筛选的研究索引。",
+      "description": "Archive Index 适合大量小项目、调研样本、摄影记录和过程档案。它保持信息密度，让项目像一张可展开的目录表。",
+      "tags": [
+        "城市观察",
+        "类型学",
+        "摄影",
+        "研究"
+      ],
+      "metrics": [
+        {
+          "label": "样本",
+          "value": "48"
+        },
+        {
+          "label": "格式",
+          "value": "Archive"
+        },
+        {
+          "label": "城市",
+          "value": "Berlin"
+        }
+      ],
+      "publish": true
+    },
+    {
+      "id": "prompt-machines",
+      "title": "Prompt Machines",
+      "subtitle": "AI 小工具、交互原型和 vibe coding 实验",
+      "year": "2026",
+      "location": "Browser",
+      "category": "Vibe Coding",
+      "template": "vibe-lab",
+      "featured": true,
+      "cover": "media/prompt-machines-cover.png",
+      "images": [
+        "media/prompt-machines-cover.png",
+        "media/prompt-machines-detail-01.png",
+        "media/prompt-machines-detail-02.png"
+      ],
+      "summary": "一组快速生成、快速测试的界面实验，关注即时反馈和可玩的交互。",
+      "description": "Vibe Lab 专门给创意代码、AI 工具、网页小实验和快速原型使用。页面视觉更跳，卡片更轻，适合把不同方向的成果放在同一组里。",
+      "tags": [
+        "AI",
+        "Prototype",
+        "React",
+        "Creative Coding"
+      ],
+      "metrics": [
+        {
+          "label": "周期",
+          "value": "1-3 days"
+        },
+        {
+          "label": "输出",
+          "value": "Web Apps"
+        },
+        {
+          "label": "状态",
+          "value": "Playable"
+        }
+      ],
+      "links": [
+        {
+          "label": "Demo",
+          "href": "https://example.com"
+        }
+      ],
+      "publish": true
+    },
+    {
+      "id": "material-gallery",
+      "title": "Material Gallery",
+      "subtitle": "材质、渲染、构造节点和视觉碎片墙",
+      "year": "2024",
+      "location": "Studio",
+      "category": "视觉实验",
+      "template": "gallery-wall",
+      "featured": false,
+      "cover": "media/material-gallery-cover.png",
+      "images": [
+        "media/material-gallery-cover.png",
+        "media/material-gallery-detail-01.png",
+        "media/material-gallery-detail-02.png"
+      ],
+      "summary": "用墙面式图库保存材质测试、渲染局部、构造节点和视觉片段。",
+      "description": "Gallery Wall 适合图片驱动的项目，可以展示大量渲染、草图、AI 图像、材质研究和过程切片，文字保持轻量。",
+      "tags": [
+        "材质",
+        "渲染",
+        "图像墙",
+        "视觉研究"
+      ],
+      "metrics": [
+        {
+          "label": "图像",
+          "value": "Gallery"
+        },
+        {
+          "label": "用途",
+          "value": "Mood / Detail"
+        },
+        {
+          "label": "工具",
+          "value": "Blender / AI"
+        }
+      ],
+      "publish": true
+    }
+  ]
+}
